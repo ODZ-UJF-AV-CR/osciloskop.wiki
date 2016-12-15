@@ -1,4 +1,2 @@
 # Notes
-
-# Results
-## 161129
+Argh. So no way to include images here?
